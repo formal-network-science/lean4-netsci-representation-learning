@@ -55,3 +55,1134 @@ title = "Generalization and transferability"
 [[family]]
 id = 6
 title = "Semi-supervised learning"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Node embeddings
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "belkin2003"
+family = 1
+order = 1
+authors = "Belkin, Niyogi"
+year = "2003"
+title = "Laplacian Eigenmaps for Dimensionality Reduction and Data Representation"
+url = "https://doi.org/10.1162/089976603321780317"
+kind = "theory+algorithm"
+root = "Belkin2003"
+status = "todo"
+
+[[paper]]
+id = "deepwalk"
+family = 1
+order = 2
+short = "DeepWalk"
+authors = "Perozzi, Al-Rfou, Skiena"
+year = "2014"
+title = "DeepWalk: Online Learning of Social Representations"
+url = "https://doi.org/10.1145/2623330.2623732"
+kind = "method"
+root = "DeepWalk"
+status = "todo"
+starred = true
+note = "In the 20th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2014), pp. 701-710."
+
+[[paper]]
+id = "line"
+family = 1
+order = 3
+short = "LINE"
+authors = "Tang, Qu, Wang, Zhang, Yan, Mei"
+year = "2015"
+title = "LINE: Large-scale Information Network Embedding"
+url = "https://doi.org/10.1145/2736277.2741093"
+kind = "method"
+root = "Line"
+status = "todo"
+note = "In the 24th International Conference on World Wide Web (WWW 2015), pp. 1067-1077."
+
+[[paper]]
+id = "node2vec"
+family = 1
+order = 4
+short = "node2vec"
+authors = "Grover, Leskovec"
+year = "2016"
+title = "node2vec: scalable feature learning for networks"
+url = "https://doi.org/10.1145/2939672.2939754"
+kind = "method"
+root = "Node2Vec"
+status = "todo"
+starred = true
+note = "In the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2016), pp. 855-864."
+
+[[paper]]
+id = "hope"
+family = 1
+order = 5
+authors = "Ou, Cui, Pei, Zhang, Zhu"
+year = "2016"
+title = "Asymmetric Transitivity Preserving Graph Embedding"
+url = "https://doi.org/10.1145/2939672.2939751"
+kind = "theory+method"
+root = "Hope"
+status = "todo"
+note = "In the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2016), pp. 1105-1114."
+
+[[paper]]
+id = "sdne"
+family = 1
+order = 6
+authors = "Wang, Cui, Zhu"
+year = "2016"
+title = "Structural Deep Network Embedding"
+url = "https://doi.org/10.1145/2939672.2939753"
+kind = "method"
+root = "Sdne"
+status = "todo"
+note = "In the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2016), pp. 1225-1234."
+
+[[paper]]
+id = "nickel2017"
+family = 1
+order = 7
+authors = "Nickel, Kiela"
+year = "2017"
+title = "Poincaré Embeddings for Learning Hierarchical Representations"
+url = "https://papers.nips.cc/paper_files/paper/2017/hash/59dfa2df42d9e3d41f5b02bfc32229dd-Abstract.html"
+kind = "method"
+root = "Nickel2017"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 30 (NeurIPS 2017)."
+
+[[paper]]
+id = "struc2vec"
+family = 1
+order = 8
+short = "struc2vec"
+authors = "Ribeiro, Savarese, Figueiredo"
+year = "2017"
+title = "struc2vec: Learning Node Representations from Structural Identity"
+url = "https://doi.org/10.1145/3097983.3098061"
+kind = "method"
+root = "Struc2Vec"
+status = "todo"
+note = "In the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2017), pp. 385-394."
+
+[[paper]]
+id = "graphwave"
+family = 1
+order = 9
+short = "GraphWave"
+authors = "Donnat, Zitnik, Hallac, Leskovec"
+year = "2018"
+title = "Learning Structural Node Embeddings via Diffusion Wavelets"
+url = "https://doi.org/10.1145/3219819.3220025"
+kind = "theory+method"
+root = "GraphWave"
+status = "todo"
+note = "In the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD 2018), pp. 1320-1329."
+
+[[paper]]
+id = "qiu2018"
+family = 1
+order = 10
+authors = "Qiu, Dong, Ma, Li, Wang, Tang"
+year = "2018"
+title = "Network Embedding as Matrix Factorization"
+url = "https://doi.org/10.1145/3159652.3159706"
+kind = "theory"
+root = "Qiu2018"
+status = "todo"
+note = "In the 11th ACM International Conference on Web Search and Data Mining (WSDM 2018), pp. 459-467."
+
+[[paper]]
+id = "sala2018"
+family = 1
+order = 11
+authors = "Sala, De Sa, Gu, Ré"
+year = "2018"
+title = "Representation Tradeoffs for Hyperbolic Embeddings"
+url = "https://proceedings.mlr.press/v80/sala18a.html"
+kind = "theory"
+root = "Sala2018"
+status = "todo"
+note = "In the 35th International Conference on Machine Learning (ICML 2018), PMLR 80, pp. 4460-4469."
+
+[[paper]]
+id = "netsmf"
+family = 1
+order = 12
+short = "NetSMF"
+authors = "Qiu, Dong, Ma, Li, Wang, Wang, Tang"
+year = "2019"
+title = "NetSMF: Large-Scale Network Embedding as Sparse Matrix Factorization"
+url = "https://doi.org/10.1145/3308558.3313446"
+kind = "theory+algorithm"
+root = "NetSmf"
+status = "todo"
+note = "In the World Wide Web Conference (WWW 2019), pp. 1509-1520."
+
+[[paper]]
+id = "chanpuriya2020-infinitewalk"
+family = 1
+order = 13
+authors = "Chanpuriya, Musco"
+year = "2020"
+title = "InfiniteWalk: Deep Network Embeddings as Laplacian Embeddings with a Nonlinearity"
+url = "https://doi.org/10.1145/3394486.3403185"
+kind = "theory"
+root = "Chanpuriya2020Infinitewalk"
+status = "todo"
+note = "In the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD 2020), pp. 1325-1333."
+
+[[paper]]
+id = "chanpuriya2020-node"
+family = 1
+order = 14
+authors = "Chanpuriya, Musco, Sotiropoulos, Tsourakakis"
+year = "2020"
+title = "Node Embeddings and Exact Low-Rank Representations of Complex Networks"
+url = "https://papers.nips.cc/paper_files/paper/2020/hash/99503bdd3c5a4c4671ada72d6fd81433-Abstract.html"
+kind = "theory"
+root = "Chanpuriya2020Node"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 33 (NeurIPS 2020), pp. 13185-13198."
+
+[[paper]]
+id = "seshadhri2020"
+family = 1
+order = 15
+authors = "Seshadhri, Sharma, Stolman, Goel"
+year = "2020"
+title = "The impossibility of low-rank representations for triangle-rich complex networks"
+url = "https://doi.org/10.1073/pnas.1911030117"
+kind = "theory"
+root = "Seshadhri2020"
+status = "todo"
+
+[[paper]]
+id = "srinivasan2020"
+family = 1
+order = 16
+authors = "Srinivasan, Ribeiro"
+year = "2020"
+title = "On the Equivalence between Positional Node Embeddings and Structural Graph Representations"
+url = "https://arxiv.org/abs/1910.00452"
+kind = "theory"
+root = "Srinivasan2020"
+status = "todo"
+note = "In the 8th International Conference on Learning Representations (ICLR 2020)."
+
+[[paper]]
+id = "chanpuriya2021-deepwalking"
+family = 1
+order = 17
+authors = "Chanpuriya, Musco, Sotiropoulos, Tsourakakis"
+year = "2021"
+title = "DeepWalking Backwards: From Embeddings Back to Graphs"
+url = "https://proceedings.mlr.press/v139/chanpuriya21a.html"
+kind = "theory"
+root = "Chanpuriya2021Deepwalking"
+status = "todo"
+note = "In the 38th International Conference on Machine Learning (ICML 2021), PMLR 139, pp. 1473-1483."
+
+[[paper]]
+id = "davison2022"
+family = 1
+order = 18
+authors = "Davison"
+year = "2022"
+title = "Asymptotics of ℓ2 Regularized Network Embeddings"
+url = "https://papers.nips.cc/paper_files/paper/2022/hash/9e800ca1a4898f49a77fc0fcf7ec77e5-Abstract-Conference.html"
+kind = "theory"
+root = "Davison2022"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 35 (NeurIPS 2022), pp. 24960-24974."
+
+[[paper]]
+id = "davison2023-asymptotics"
+family = 1
+order = 19
+authors = "Davison, Austern"
+year = "2023"
+title = "Asymptotics of Network Embeddings Learned via Subsampling"
+url = "https://www.jmlr.org/papers/v24/21-0841.html"
+kind = "theory"
+root = "Davison2023Asymptotics"
+status = "todo"
+note = "Journal of Machine Learning Research 24 (2023), 1-120."
+
+# ---------------------------------------------------------------------------------------------
+# 2. Graph neural network models
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "bruna2014"
+family = 2
+order = 1
+authors = "Bruna, Zaremba, Szlam, LeCun"
+year = "2014"
+title = "Spectral Networks and Locally Connected Networks on Graphs"
+url = "https://arxiv.org/abs/1312.6203"
+kind = "method"
+root = "Bruna2014"
+status = "todo"
+note = "In the 2nd International Conference on Learning Representations (ICLR 2014)."
+
+[[paper]]
+id = "chebnet"
+family = 2
+order = 2
+short = "ChebNet"
+authors = "Defferrard, Bresson, Vandergheynst"
+year = "2016"
+title = "Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering"
+url = "https://papers.nips.cc/paper_files/paper/2016/hash/04df4d434d481c5bb723be1b6df1ee65-Abstract.html"
+kind = "method"
+root = "ChebNet"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 29 (NeurIPS 2016)."
+
+[[paper]]
+id = "vgae"
+family = 2
+order = 3
+short = "VGAE"
+authors = "Kipf, Welling"
+year = "2016"
+title = "Variational Graph Auto-Encoders"
+url = "https://arxiv.org/abs/1611.07308"
+kind = "method"
+root = "Vgae"
+status = "todo"
+note = "In the workshop on Bayesian Deep Learning of NeurIPS 2016, on arXiv (1611.07308)."
+
+[[paper]]
+id = "ggnn"
+family = 2
+order = 4
+short = "GGNN"
+authors = "Li, Tarlow, Brockschmidt, Zemel"
+year = "2016"
+title = "Gated Graph Sequence Neural Networks"
+url = "https://arxiv.org/abs/1511.05493"
+kind = "method"
+root = "Ggnn"
+status = "todo"
+note = "In the 4th International Conference on Learning Representations (ICLR 2016)."
+
+[[paper]]
+id = "mpnn"
+family = 2
+order = 5
+short = "MPNN"
+authors = "Gilmer, Schoenholz, Riley, Vinyals, Dahl"
+year = "2017"
+title = "Neural Message Passing for Quantum Chemistry"
+url = "https://proceedings.mlr.press/v70/gilmer17a.html"
+kind = "method"
+root = "Mpnn"
+status = "todo"
+starred = true
+note = "In the 34th International Conference on Machine Learning (ICML 2017), PMLR 70, pp. 1263-1272."
+
+[[paper]]
+id = "graphsage"
+family = 2
+order = 6
+short = "GraphSAGE"
+authors = "Hamilton, Ying, Leskovec"
+year = "2017"
+title = "Inductive Representation Learning on Large Graphs"
+url = "https://papers.nips.cc/paper_files/paper/2017/hash/5dd9db5e033da9c6fb5ba83c7a7ebea9-Abstract.html"
+kind = "method"
+root = "GraphSage"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 30 (NeurIPS 2017)."
+
+[[paper]]
+id = "gcn"
+family = 2
+order = 7
+short = "GCN"
+authors = "Kipf, Welling"
+year = "2017"
+title = "Semi-Supervised Classification with Graph Convolutional Networks"
+url = "https://arxiv.org/abs/1609.02907"
+kind = "method"
+root = "Gcn"
+status = "todo"
+starred = true
+note = "In the 5th International Conference on Learning Representations (ICLR 2017)."
+
+[[paper]]
+id = "gat"
+family = 2
+order = 8
+short = "GAT"
+authors = "Veličković, Cucurull, Casanova, Romero, Liò, Bengio"
+year = "2018"
+title = "Graph Attention Networks"
+url = "https://arxiv.org/abs/1710.10903"
+kind = "method"
+root = "Gat"
+status = "todo"
+note = "In the 6th International Conference on Learning Representations (ICLR 2018)."
+
+[[paper]]
+id = "jk-net"
+family = 2
+order = 9
+short = "JK-Net"
+authors = "Xu, Li, Tian, Sonobe, Kawarabayashi, Jegelka"
+year = "2018"
+title = "Representation Learning on Graphs with Jumping Knowledge Networks"
+url = "https://proceedings.mlr.press/v80/xu18c.html"
+kind = "method"
+root = "JkNet"
+status = "todo"
+note = "In the 35th International Conference on Machine Learning (ICML 2018), PMLR 80, pp. 5453-5462."
+
+[[paper]]
+id = "diffpool"
+family = 2
+order = 10
+short = "DiffPool"
+authors = "Ying, You, Morris, Ren, Hamilton, Leskovec"
+year = "2018"
+title = "Hierarchical Graph Representation Learning with Differentiable Pooling"
+url = "https://papers.nips.cc/paper_files/paper/2018/hash/e77dbaf6759253c7c6d0efc5690369c7-Abstract.html"
+kind = "method"
+root = "DiffPool"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 31 (NeurIPS 2018)."
+
+[[paper]]
+id = "hgcn"
+family = 2
+order = 11
+short = "HGCN"
+authors = "Chami, Ying, Ré, Leskovec"
+year = "2019"
+title = "Hyperbolic Graph Convolutional Neural Networks"
+url = "https://papers.nips.cc/paper_files/paper/2019/hash/0415740eaa4d9decbc8da001d3fd805f-Abstract.html"
+kind = "method"
+root = "Hgcn"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 32 (NeurIPS 2019)."
+
+[[paper]]
+id = "appnp"
+family = 2
+order = 12
+short = "APPNP"
+authors = "Gasteiger, Bojchevski, Günnemann"
+year = "2019"
+title = "Predict then Propagate: Graph Neural Networks meet Personalized PageRank"
+url = "https://arxiv.org/abs/1810.05997"
+kind = "method"
+root = "Appnp"
+status = "todo"
+note = "In the 7th International Conference on Learning Representations (ICLR 2019)."
+
+[[paper]]
+id = "dgi"
+family = 2
+order = 13
+short = "DGI"
+authors = "Veličković, Fedus, Hamilton, Liò, Bengio, Hjelm"
+year = "2019"
+title = "Deep Graph Infomax"
+url = "https://arxiv.org/abs/1809.10341"
+kind = "method"
+root = "Dgi"
+status = "todo"
+note = "In the 7th International Conference on Learning Representations (ICLR 2019)."
+
+[[paper]]
+id = "sgc"
+family = 2
+order = 14
+short = "SGC"
+authors = "Wu, Zhang, de Souza, Fifty, Yu, Weinberger"
+year = "2019"
+title = "Simplifying Graph Convolutional Networks"
+url = "https://proceedings.mlr.press/v97/wu19e.html"
+kind = "method"
+root = "Sgc"
+status = "todo"
+note = "In the 36th International Conference on Machine Learning (ICML 2019), PMLR 97, pp. 6861-6871."
+
+[[paper]]
+id = "gcnii"
+family = 2
+order = 15
+short = "GCNII"
+authors = "Chen, Wei, Huang, Ding, Li"
+year = "2020"
+title = "Simple and Deep Graph Convolutional Networks"
+url = "https://proceedings.mlr.press/v119/chen20v.html"
+kind = "method"
+root = "Gcnii"
+status = "todo"
+note = "In the 37th International Conference on Machine Learning (ICML 2020), PMLR 119, pp. 1725-1735."
+
+[[paper]]
+id = "pna"
+family = 2
+order = 16
+short = "PNA"
+authors = "Corso, Cavalleri, Beaini, Liò, Veličković"
+year = "2020"
+title = "Principal Neighbourhood Aggregation for Graph Nets"
+url = "https://papers.nips.cc/paper_files/paper/2020/hash/99cad265a1768cc2dd013f0e740300ae-Abstract.html"
+kind = "method"
+root = "Pna"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 33 (NeurIPS 2020), pp. 13260-13271."
+
+[[paper]]
+id = "dropedge"
+family = 2
+order = 17
+short = "DropEdge"
+authors = "Rong, Huang, Xu, Huang"
+year = "2020"
+title = "DropEdge: Towards Deep Graph Convolutional Networks on Node Classification"
+url = "https://arxiv.org/abs/1907.10903"
+kind = "method"
+root = "DropEdge"
+status = "todo"
+note = "In the 8th International Conference on Learning Representations (ICLR 2020)."
+
+[[paper]]
+id = "graphormer"
+family = 2
+order = 18
+short = "Graphormer"
+authors = "Ying, Cai, Luo, Zheng, Ke, He, Shen, Liu"
+year = "2021"
+title = "Do Transformers Really Perform Badly for Graph Representation?"
+url = "https://papers.nips.cc/paper_files/paper/2021/hash/f1c1592588411002af340cbaedd6fc33-Abstract.html"
+kind = "method"
+root = "Graphormer"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 34 (NeurIPS 2021), pp. 28877-28888."
+
+[[paper]]
+id = "gatv2"
+family = 2
+order = 19
+short = "GATv2"
+authors = "Brody, Alon, Yahav"
+year = "2022"
+title = "How Attentive are Graph Attention Networks?"
+url = "https://arxiv.org/abs/2105.14491"
+kind = "method"
+root = "GatV2"
+status = "todo"
+note = "In the 10th International Conference on Learning Representations (ICLR 2022)."
+
+# ---------------------------------------------------------------------------------------------
+# 3. Expressive power
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "chen2019-equivalence"
+family = 3
+order = 1
+authors = "Chen, Villar, Chen, Bruna"
+year = "2019"
+title = "On the equivalence between graph isomorphism testing and function approximation with GNNs"
+url = "https://papers.nips.cc/paper_files/paper/2019/hash/71ee911dd06428a96c143a0b135041a4-Abstract.html"
+kind = "theory"
+root = "Chen2019Equivalence"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 32 (NeurIPS 2019)."
+
+[[paper]]
+id = "maron2019-provably"
+family = 3
+order = 2
+authors = "Maron, Ben-Hamu, Serviansky, Lipman"
+year = "2019"
+title = "Provably Powerful Graph Networks"
+url = "https://papers.nips.cc/paper_files/paper/2019/hash/bb04af0f7ecaee4aae62035497da1387-Abstract.html"
+kind = "theory"
+root = "Maron2019Provably"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 32 (NeurIPS 2019)."
+
+[[paper]]
+id = "maron2019-invariant"
+family = 3
+order = 3
+authors = "Maron, Ben-Hamu, Shamir, Lipman"
+year = "2019"
+title = "Invariant and Equivariant Graph Networks"
+url = "https://arxiv.org/abs/1812.09902"
+kind = "theory"
+root = "Maron2019Invariant"
+status = "todo"
+note = "In the 7th International Conference on Learning Representations (ICLR 2019)."
+
+[[paper]]
+id = "maron2019-universality"
+family = 3
+order = 4
+authors = "Maron, Fetaya, Segol, Lipman"
+year = "2019"
+title = "On the Universality of Invariant Networks"
+url = "https://proceedings.mlr.press/v97/maron19a.html"
+kind = "theory"
+root = "Maron2019Universality"
+status = "todo"
+note = "In the 36th International Conference on Machine Learning (ICML 2019), PMLR 97, pp. 4363-4371."
+
+[[paper]]
+id = "morris2019"
+family = 3
+order = 5
+authors = "Morris, Ritzert, Fey, Hamilton, Lenssen, Rattan, Grohe"
+year = "2019"
+title = "Weisfeiler and Leman Go Neural: Higher-Order Graph Neural Networks"
+url = "https://doi.org/10.1609/aaai.v33i01.33014602"
+kind = "theory"
+root = "Morris2019"
+status = "todo"
+
+[[paper]]
+id = "gin"
+family = 3
+order = 6
+short = "GIN"
+authors = "Xu, Hu, Leskovec, Jegelka"
+year = "2019"
+title = "How Powerful are Graph Neural Networks?"
+url = "https://arxiv.org/abs/1810.00826"
+kind = "theory"
+root = "Gin"
+status = "todo"
+starred = true
+note = "In the 7th International Conference on Learning Representations (ICLR 2019)."
+
+[[paper]]
+id = "barcelo2020"
+family = 3
+order = 7
+authors = "Barceló, Kostylev, Monet, Pérez, Reutter, Silva"
+year = "2020"
+title = "The logical expressiveness of graph neural networks"
+url = "https://hal.science/hal-03356968"
+kind = "theory"
+root = "Barcelo2020"
+status = "todo"
+note = "In the 8th International Conference on Learning Representations (ICLR 2020)."
+
+[[paper]]
+id = "chen2020"
+family = 3
+order = 8
+authors = "Chen, Chen, Villar, Bruna"
+year = "2020"
+title = "Can Graph Neural Networks Count Substructures?"
+url = "https://papers.nips.cc/paper_files/paper/2020/hash/75877cb75154206c4e65e76b88a12712-Abstract.html"
+kind = "theory"
+root = "Chen2020"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 33 (NeurIPS 2020), pp. 10383-10395."
+
+[[paper]]
+id = "loukas2020"
+family = 3
+order = 9
+authors = "Loukas"
+year = "2020"
+title = "What graph neural networks cannot learn: depth vs width"
+url = "https://arxiv.org/abs/1907.03199"
+kind = "theory"
+root = "Loukas2020"
+status = "todo"
+note = "In the 8th International Conference on Learning Representations (ICLR 2020)."
+
+[[paper]]
+id = "azizian2021"
+family = 3
+order = 10
+authors = "Azizian, Lelarge"
+year = "2021"
+title = "Expressive Power of Invariant and Equivariant Graph Neural Networks"
+url = "https://arxiv.org/abs/2006.15646"
+kind = "theory"
+root = "Azizian2021"
+status = "todo"
+note = "In the 9th International Conference on Learning Representations (ICLR 2021)."
+
+[[paper]]
+id = "grohe2021"
+family = 3
+order = 11
+authors = "Grohe"
+year = "2021"
+title = "The Logic of Graph Neural Networks"
+url = "https://doi.org/10.1109/lics52264.2021.9470677"
+kind = "theory"
+root = "Grohe2021"
+status = "todo"
+note = "In the 36th Annual ACM/IEEE Symposium on Logic in Computer Science (LICS 2021), pp. 1-17."
+
+[[paper]]
+id = "geerts2022"
+family = 3
+order = 12
+authors = "Geerts, Reutter"
+year = "2022"
+title = "Expressiveness and Approximation Properties of Graph Neural Networks"
+url = "https://arxiv.org/abs/2204.04661"
+kind = "theory"
+root = "Geerts2022"
+status = "todo"
+note = "In the 10th International Conference on Learning Representations (ICLR 2022)."
+
+[[paper]]
+id = "zhang2023-rethinking"
+family = 3
+order = 13
+authors = "Zhang, Luo, Wang, He"
+year = "2023"
+title = "Rethinking the Expressive Power of GNNs via Graph Biconnectivity"
+url = "https://arxiv.org/abs/2301.09505"
+kind = "theory"
+root = "Zhang2023Rethinking"
+status = "todo"
+note = "In the 11th International Conference on Learning Representations (ICLR 2023)."
+
+# ---------------------------------------------------------------------------------------------
+# 4. Oversmoothing and over-squashing
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "li2018"
+family = 4
+order = 1
+authors = "Li, Han, Wu"
+year = "2018"
+title = "Deeper Insights Into Graph Convolutional Networks for Semi-Supervised Learning"
+url = "https://doi.org/10.1609/aaai.v32i1.11604"
+kind = "theory"
+root = "Li2018"
+status = "todo"
+
+[[paper]]
+id = "cai2020"
+family = 4
+order = 2
+authors = "Cai, Wang"
+year = "2020"
+title = "A Note on Over-Smoothing for Graph Neural Networks"
+url = "https://arxiv.org/abs/2006.13318"
+kind = "theory"
+root = "Cai2020"
+status = "todo"
+note = "In the workshop Graph Representation Learning and Beyond of ICML 2020, on arXiv (2006.13318)."
+
+[[paper]]
+id = "oono2020"
+family = 4
+order = 3
+authors = "Oono, Suzuki"
+year = "2020"
+title = "Graph Neural Networks Exponentially Lose Expressive Power for Node Classification"
+url = "https://arxiv.org/abs/1905.10947"
+kind = "theory"
+root = "Oono2020"
+status = "todo"
+starred = true
+note = "In the 8th International Conference on Learning Representations (ICLR 2020)."
+
+[[paper]]
+id = "alon2021-bottleneck"
+family = 4
+order = 4
+authors = "Alon, Yahav"
+year = "2021"
+title = "On the Bottleneck of Graph Neural Networks and its Practical Implications"
+url = "https://arxiv.org/abs/2006.05205"
+kind = "theory"
+root = "Alon2021Bottleneck"
+status = "todo"
+starred = true
+note = "In the 9th International Conference on Learning Representations (ICLR 2021)."
+
+[[paper]]
+id = "bodnar2022"
+family = 4
+order = 5
+authors = "Bodnar, Di Giovanni, Chamberlain, Liò, Bronstein"
+year = "2022"
+title = "Neural Sheaf Diffusion: A Topological Perspective on Heterophily and Oversmoothing in GNNs"
+url = "https://papers.nips.cc/paper_files/paper/2022/hash/75c45fca2aa416ada062b26cc4fb7641-Abstract-Conference.html"
+kind = "theory"
+root = "Bodnar2022"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 35 (NeurIPS 2022), pp. 18527-18541."
+
+[[paper]]
+id = "keriven2022-smoothing"
+family = 4
+order = 6
+authors = "Keriven"
+year = "2022"
+title = "Not too little, not too much: a theoretical analysis of graph (over)smoothing"
+url = "https://papers.nips.cc/paper_files/paper/2022/hash/0f956ca6f667c62e0f71511773c86a59-Abstract-Conference.html"
+kind = "theory"
+root = "Keriven2022Smoothing"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 35 (NeurIPS 2022), pp. 2268-2281."
+
+[[paper]]
+id = "topping2022"
+family = 4
+order = 7
+authors = "Topping, Di Giovanni, Chamberlain, Dong, Bronstein"
+year = "2022"
+title = "Understanding over-squashing and bottlenecks on graphs via curvature"
+url = "https://arxiv.org/abs/2111.14522"
+kind = "theory"
+root = "Topping2022"
+status = "todo"
+note = "In the 10th International Conference on Learning Representations (ICLR 2022)."
+
+[[paper]]
+id = "yan2022"
+family = 4
+order = 8
+authors = "Yan, Hashemi, Swersky, Yang, Koutra"
+year = "2022"
+title = "Two Sides of the Same Coin: Heterophily and Oversmoothing in Graph Convolutional Neural Networks"
+url = "https://doi.org/10.1109/icdm54844.2022.00169"
+kind = "theory"
+root = "Yan2022"
+status = "todo"
+note = "In the 2022 IEEE International Conference on Data Mining (ICDM 2022), pp. 1287-1292."
+
+[[paper]]
+id = "black2023"
+family = 4
+order = 9
+authors = "Black, Wan, Nayyeri, Wang"
+year = "2023"
+title = "Understanding Oversquashing in GNNs through the Lens of Effective Resistance"
+url = "https://proceedings.mlr.press/v202/black23a.html"
+kind = "theory"
+root = "Black2023"
+status = "todo"
+note = "In the 40th International Conference on Machine Learning (ICML 2023), PMLR 202, pp. 2528-2547."
+
+[[paper]]
+id = "di-giovanni2023-squashing"
+family = 4
+order = 10
+authors = "Di Giovanni, Giusti, Barbero, Luise, Liò, Bronstein"
+year = "2023"
+title = "On Over-Squashing in Message Passing Neural Networks: The Impact of Width, Depth, and Topology"
+url = "https://proceedings.mlr.press/v202/di-giovanni23a.html"
+kind = "theory"
+root = "DiGiovanni2023Squashing"
+status = "todo"
+note = "In the 40th International Conference on Machine Learning (ICML 2023), PMLR 202, pp. 7865-7885."
+
+[[paper]]
+id = "di-giovanni2023-energies"
+family = 4
+order = 11
+authors = "Di Giovanni, Rowbottom, Chamberlain, Markovich, Bronstein"
+year = "2023"
+title = "Understanding convolution on graphs via energies"
+url = "https://arxiv.org/abs/2206.10991"
+kind = "theory"
+root = "DiGiovanni2023Energies"
+status = "todo"
+note = "Transactions on Machine Learning Research (August 2023)."
+
+[[paper]]
+id = "nguyen2023"
+family = 4
+order = 12
+authors = "Nguyen, Nong, Nguyen, Ho, Osher, Nguyen"
+year = "2023"
+title = "Revisiting Over-smoothing and Over-squashing Using Ollivier-Ricci Curvature"
+url = "https://proceedings.mlr.press/v202/nguyen23c.html"
+kind = "theory"
+root = "Nguyen2023"
+status = "todo"
+note = "In the 40th International Conference on Machine Learning (ICML 2023), PMLR 202, pp. 25956-25979."
+
+[[paper]]
+id = "wu2023"
+family = 4
+order = 13
+authors = "Wu, Ajorlou, Wu, Jadbabaie"
+year = "2023"
+title = "Demystifying Oversmoothing in Attention-Based Graph Neural Networks"
+url = "https://papers.nips.cc/paper_files/paper/2023/hash/6e4cdfdd909ea4e34bfc85a12774cba0-Abstract-Conference.html"
+kind = "theory"
+root = "Wu2023"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 36 (NeurIPS 2023), pp. 35084-35106."
+
+[[paper]]
+id = "wu2023-asymptotic"
+family = 4
+order = 14
+authors = "Wu, Chen, Wang, Jadbabaie"
+year = "2023"
+title = "A Non-Asymptotic Analysis of Oversmoothing in Graph Neural Networks"
+url = "https://arxiv.org/abs/2212.10701"
+kind = "theory"
+root = "Wu2023Asymptotic"
+status = "todo"
+note = "In the 11th International Conference on Learning Representations (ICLR 2023)."
+
+[[paper]]
+id = "di-giovanni2024"
+family = 4
+order = 15
+authors = "Di Giovanni, Rusch, Bronstein, Deac, Lackenby, Mishra, Veličković"
+year = "2024"
+title = "How does over-squashing affect the power of GNNs?"
+url = "https://arxiv.org/abs/2306.03589"
+kind = "theory"
+root = "DiGiovanni2024"
+status = "todo"
+note = "Transactions on Machine Learning Research (February 2024)."
+
+[[paper]]
+id = "roth2024"
+family = 4
+order = 16
+authors = "Roth, Liebig"
+year = "2024"
+title = "Rank Collapse Causes Over-Smoothing and Over-Correlation in Graph Neural Networks"
+url = "https://proceedings.mlr.press/v231/roth24a.html"
+kind = "theory"
+root = "Roth2024"
+status = "todo"
+note = "In the 2nd Learning on Graphs Conference (LoG 2023), PMLR 231, pp. 35:1-35:23."
+
+[[paper]]
+id = "scholkemper2025"
+family = 4
+order = 17
+authors = "Scholkemper, Wu, Jadbabaie, Schaub"
+year = "2025"
+title = "Residual Connections and Normalization Can Provably Prevent Oversmoothing in GNNs"
+url = "https://arxiv.org/abs/2406.02997"
+kind = "theory"
+root = "Scholkemper2025"
+status = "todo"
+note = "In the 13th International Conference on Learning Representations (ICLR 2025)."
+
+[[paper]]
+id = "southern2025"
+family = 4
+order = 18
+authors = "Southern, Di Giovanni, Bronstein, Lutzeyer"
+year = "2025"
+title = "Understanding Virtual Nodes: Oversquashing and Node Heterogeneity"
+url = "https://arxiv.org/abs/2405.13526"
+kind = "theory"
+root = "Southern2025"
+status = "todo"
+note = "In the 13th International Conference on Learning Representations (ICLR 2025)."
+
+# ---------------------------------------------------------------------------------------------
+# 5. Generalization and transferability
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "garg2020"
+family = 5
+order = 1
+authors = "Garg, Jegelka, Jaakkola"
+year = "2020"
+title = "Generalization and Representational Limits of Graph Neural Networks"
+url = "https://proceedings.mlr.press/v119/garg20c.html"
+kind = "theory"
+root = "Garg2020"
+status = "todo"
+note = "In the 37th International Conference on Machine Learning (ICML 2020), PMLR 119, pp. 3419-3430."
+
+[[paper]]
+id = "keriven2020"
+family = 5
+order = 2
+authors = "Keriven, Bietti, Vaiter"
+year = "2020"
+title = "Convergence and Stability of Graph Convolutional Networks on Large Random Graphs"
+url = "https://papers.nips.cc/paper_files/paper/2020/hash/f5a14d4963acf488e3a24780a84ac96c-Abstract.html"
+kind = "theory"
+root = "Keriven2020"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 33 (NeurIPS 2020), pp. 21512-21523."
+
+[[paper]]
+id = "ruiz2020"
+family = 5
+order = 3
+authors = "Ruiz, Chamon, Ribeiro"
+year = "2020"
+title = "Graphon Neural Networks and the Transferability of Graph Neural Networks"
+url = "https://papers.nips.cc/paper_files/paper/2020/hash/12bcd658ef0a540cabc36cdf2b1046fd-Abstract.html"
+kind = "theory"
+root = "Ruiz2020"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 33 (NeurIPS 2020), pp. 1702-1712."
+
+[[paper]]
+id = "baranwal2021"
+family = 5
+order = 4
+authors = "Baranwal, Fountoulakis, Jagannath"
+year = "2021"
+title = "Graph Convolution for Semi-Supervised Classification: Improved Linear Separability and Out-of-Distribution Generalization"
+url = "https://proceedings.mlr.press/v139/baranwal21a.html"
+kind = "theory"
+root = "Baranwal2021"
+status = "todo"
+note = "In the 38th International Conference on Machine Learning (ICML 2021), PMLR 139, pp. 684-693."
+
+[[paper]]
+id = "levie2021"
+family = 5
+order = 5
+authors = "Levie, Huang, Bucci, Bronstein, Kutyniok"
+year = "2021"
+title = "Transferability of Spectral Graph Convolutional Neural Networks"
+url = "https://www.jmlr.org/papers/v22/20-213.html"
+kind = "theory"
+root = "Levie2021"
+status = "todo"
+note = "Journal of Machine Learning Research 22 (2021), 1-59."
+
+[[paper]]
+id = "liao2021"
+family = 5
+order = 6
+authors = "Liao, Urtasun, Zemel"
+year = "2021"
+title = "A PAC-Bayesian Approach to Generalization Bounds for Graph Neural Networks"
+url = "https://arxiv.org/abs/2012.07690"
+kind = "theory"
+root = "Liao2021"
+status = "todo"
+note = "In the 9th International Conference on Learning Representations (ICLR 2021)."
+
+[[paper]]
+id = "maskey2022"
+family = 5
+order = 7
+authors = "Maskey, Levie, Lee, Kutyniok"
+year = "2022"
+title = "Generalization Analysis of Message Passing Neural Networks on Large Random Graphs"
+url = "https://papers.nips.cc/paper_files/paper/2022/hash/1eeaae7c89d9484926db6974b6ece564-Abstract-Conference.html"
+kind = "theory"
+root = "Maskey2022"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 35 (NeurIPS 2022), pp. 4805-4817."
+
+[[paper]]
+id = "baranwal2023"
+family = 5
+order = 8
+authors = "Baranwal, Fountoulakis, Jagannath"
+year = "2023"
+title = "Effects of Graph Convolutions in Multi-layer Networks"
+url = "https://arxiv.org/abs/2204.09297"
+kind = "theory"
+root = "Baranwal2023"
+status = "todo"
+note = "In the 11th International Conference on Learning Representations (ICLR 2023)."
+
+[[paper]]
+id = "fountoulakis2023"
+family = 5
+order = 9
+authors = "Fountoulakis, Levi, Yang, Baranwal, Jagannath"
+year = "2023"
+title = "Graph Attention Retrospective"
+url = "https://www.jmlr.org/papers/v24/22-125.html"
+kind = "theory"
+root = "Fountoulakis2023"
+status = "todo"
+note = "Journal of Machine Learning Research 24 (2023), 1-52."
+
+# ---------------------------------------------------------------------------------------------
+# 6. Semi-supervised learning
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "zhou2003"
+family = 6
+order = 1
+authors = "Zhou, Bousquet, Lal, Weston, Schölkopf"
+year = "2003"
+title = "Learning with local and global consistency"
+url = "https://papers.nips.cc/paper_files/paper/2003/hash/87682805257e619d49b8e0dfdc14affa-Abstract.html"
+kind = "method"
+root = "Zhou2003"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 16 (NeurIPS 2003)."
+
+[[paper]]
+id = "zhu2003"
+family = 6
+order = 2
+authors = "Zhu, Ghahramani, Lafferty"
+year = "2003"
+title = "Semi-supervised learning using Gaussian fields and harmonic functions"
+url = "https://cdn.aaai.org/ICML/2003/ICML03-118.pdf"
+kind = "theory"
+root = "Zhu2003"
+status = "todo"
+starred = true
+note = "In the 20th International Conference on Machine Learning (ICML 2003), pp. 912-919."
+
+[[paper]]
+id = "belkin2004"
+family = 6
+order = 3
+authors = "Belkin, Matveeva, Niyogi"
+year = "2004"
+title = "Regularization and Semi-supervised Learning on Large Graphs"
+url = "https://doi.org/10.1007/978-3-540-27819-1_43"
+kind = "theory"
+root = "Belkin2004"
+status = "todo"
+note = "In Learning Theory (COLT 2004), Lecture Notes in Computer Science 3120, pp. 624-638."
+
+[[paper]]
+id = "el-alaoui2016"
+family = 6
+order = 4
+authors = "El Alaoui, Cheng, Ramdas, Wainwright, Jordan"
+year = "2016"
+title = "Asymptotic behavior of ℓp-based Laplacian regularization in semi-supervised learning"
+url = "https://proceedings.mlr.press/v49/elalaoui16.html"
+kind = "theory"
+root = "ElAlaoui2016"
+status = "todo"
+note = "In the 29th Conference on Learning Theory (COLT 2016), PMLR 49, pp. 879-906."
+
+[[paper]]
+id = "calder2020"
+family = 6
+order = 5
+authors = "Calder, Slepčev"
+year = "2020"
+title = "Properly-Weighted Graph Laplacian for Semi-supervised Learning"
+url = "https://doi.org/10.1007/s00245-019-09637-3"
+kind = "theory"
+root = "Calder2020"
+status = "todo"
