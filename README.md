@@ -4,7 +4,8 @@
 
 Lean 4 formalizations of papers on representation learning on graphs, which maps the vertices of a
 graph, or whole graphs, to vectors: node embeddings, graph neural networks, their expressive power,
-oversmoothing and over-squashing, and their generalization and transferability.
+oversmoothing and over-squashing, their generalization and transferability, and semi-supervised
+learning on the vertices of a graph.
 
 This repository is a hub of methods in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library
@@ -33,6 +34,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [3. Expressive power](#3-expressive-power) | 0 | 0 | 0 | 0 | 0 |
 | [4. Oversmoothing and over-squashing](#4-oversmoothing-and-over-squashing) | 0 | 0 | 0 | 0 | 0 |
 | [5. Generalization and transferability](#5-generalization-and-transferability) | 0 | 0 | 0 | 0 | 0 |
+| [6. Semi-supervised learning](#6-semi-supervised-learning) | 0 | 0 | 0 | 0 | 0 |
 | **All** | **0** | **0** | **0** | **0** | **0** |
 
 <!-- END catalog:summary -->
@@ -62,6 +64,9 @@ generate networks are in
 
 
 ### 5. Generalization and transferability
+
+
+### 6. Semi-supervised learning
 
 <!-- END catalog:papers -->
 

@@ -1,6 +1,6 @@
 # The papers of this hub, one [[paper]] per repository to be, grouped by family: node embeddings, the
-# models of graph neural networks, their expressive power, oversmoothing and over-squashing, and their
-# generalization and transferability.
+# models of graph neural networks, their expressive power, oversmoothing and over-squashing, their
+# generalization and transferability, and semi-supervised learning on the vertices of a graph.
 #
 # The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
 # formalization records the exact citation of its paper in its Phase 0, and corrects the entry
@@ -51,3 +51,7 @@ title = "Oversmoothing and over-squashing"
 [[family]]
 id = 5
 title = "Generalization and transferability"
+
+[[family]]
+id = 6
+title = "Semi-supervised learning"
