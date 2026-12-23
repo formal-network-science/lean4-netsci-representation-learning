@@ -29,13 +29,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Node embeddings](#1-node-embeddings) | 19 | 0 | 0 | 0 | 19 |
-| [2. Graph neural network models](#2-graph-neural-network-models) | 19 | 0 | 0 | 0 | 19 |
+| [1. Node embeddings](#1-node-embeddings) | 20 | 0 | 0 | 0 | 20 |
+| [2. Graph neural network models](#2-graph-neural-network-models) | 20 | 0 | 0 | 0 | 20 |
 | [3. Expressive power](#3-expressive-power) | 13 | 0 | 0 | 0 | 13 |
 | [4. Oversmoothing and over-squashing](#4-oversmoothing-and-over-squashing) | 18 | 0 | 0 | 0 | 18 |
 | [5. Generalization and transferability](#5-generalization-and-transferability) | 9 | 0 | 0 | 0 | 9 |
 | [6. Semi-supervised learning](#6-semi-supervised-learning) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **83** | **0** | **0** | **0** | **83** |
+| **All** | **85** | **0** | **0** | **0** | **85** |
 
 <!-- END catalog:summary -->
 
@@ -58,6 +58,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Belkin, Niyogi (2003), [Laplacian Eigenmaps for Dimensionality Reduction and Data Representation](https://doi.org/10.1162/089976603321780317)
 - [ ] ★ Perozzi, Al-Rfou, Skiena (2014), [DeepWalk: Online Learning of Social Representations](https://doi.org/10.1145/2623330.2623732)
 - [ ] Tang, Qu, Wang, Zhang, Yan, Mei (2015), [LINE: Large-scale Information Network Embedding](https://doi.org/10.1145/2736277.2741093)
+- [ ] Cao, Lu, Xu (2015), [GraRep: Learning Graph Representations with Global Structural Information](https://doi.org/10.1145/2806416.2806512)
 - [ ] ★ Grover, Leskovec (2016), [node2vec: scalable feature learning for networks](https://doi.org/10.1145/2939672.2939754)
 - [ ] Ou, Cui, Pei, Zhang, Zhu (2016), [Asymmetric Transitivity Preserving Graph Embedding](https://doi.org/10.1145/2939672.2939751)
 - [ ] Wang, Cui, Zhu (2016), [Structural Deep Network Embedding](https://doi.org/10.1145/2939672.2939753)
@@ -68,15 +69,16 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Sala, De Sa, Gu, Ré (2018), [Representation Tradeoffs for Hyperbolic Embeddings](https://proceedings.mlr.press/v80/sala18a.html)
 - [ ] Qiu, Dong, Ma, Li, Wang, Wang, Tang (2019), [NetSMF: Large-Scale Network Embedding as Sparse Matrix Factorization](https://doi.org/10.1145/3308558.3313446)
 - [ ] Chanpuriya, Musco (2020), [InfiniteWalk: Deep Network Embeddings as Laplacian Embeddings with a Nonlinearity](https://doi.org/10.1145/3394486.3403185)
-- [ ] Chanpuriya, Musco, Sotiropoulos, Tsourakakis (2020), [Node Embeddings and Exact Low-Rank Representations of Complex Networks](https://papers.nips.cc/paper_files/paper/2020/hash/99503bdd3c5a4c4671ada72d6fd81433-Abstract.html)
+- [ ] Chanpuriya, Musco, Tsourakakis, Sotiropoulos (2020), [Node Embeddings and Exact Low-Rank Representations of Complex Networks](https://papers.nips.cc/paper_files/paper/2020/hash/99503bdd3c5a4c4671ada72d6fd81433-Abstract.html)
 - [ ] Seshadhri, Sharma, Stolman, Goel (2020), [The impossibility of low-rank representations for triangle-rich complex networks](https://doi.org/10.1073/pnas.1911030117)
 - [ ] Srinivasan, Ribeiro (2020), [On the Equivalence between Positional Node Embeddings and Structural Graph Representations](https://arxiv.org/abs/1910.00452)
-- [ ] Chanpuriya, Musco, Sotiropoulos, Tsourakakis (2021), [DeepWalking Backwards: From Embeddings Back to Graphs](https://proceedings.mlr.press/v139/chanpuriya21a.html)
+- [ ] Chanpuriya, Musco, Sotiropoulos, Tsourakakis (2021), [DeepWalking Backwards: From Node Embeddings Back to Graphs](https://proceedings.mlr.press/v139/chanpuriya21a.html)
 - [ ] Davison (2022), [Asymptotics of ℓ2 Regularized Network Embeddings](https://papers.nips.cc/paper_files/paper/2022/hash/9e800ca1a4898f49a77fc0fcf7ec77e5-Abstract-Conference.html)
 - [ ] Davison, Austern (2023), [Asymptotics of Network Embeddings Learned via Subsampling](https://www.jmlr.org/papers/v24/21-0841.html)
 
 ### 2. Graph neural network models
 
+- [ ] Scarselli, Gori, Tsoi, Hagenbuchner, Monfardini (2009), [The Graph Neural Network Model](https://doi.org/10.1109/tnn.2008.2005605)
 - [ ] Bruna, Zaremba, Szlam, LeCun (2014), [Spectral Networks and Locally Connected Networks on Graphs](https://arxiv.org/abs/1312.6203)
 - [ ] Defferrard, Bresson, Vandergheynst (2016), [Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering](https://papers.nips.cc/paper_files/paper/2016/hash/04df4d434d481c5bb723be1b6df1ee65-Abstract.html)
 - [ ] Kipf, Welling (2016), [Variational Graph Auto-Encoders](https://arxiv.org/abs/1611.07308)
@@ -94,7 +96,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Chen, Wei, Huang, Ding, Li (2020), [Simple and Deep Graph Convolutional Networks](https://proceedings.mlr.press/v119/chen20v.html)
 - [ ] Corso, Cavalleri, Beaini, Liò, Veličković (2020), [Principal Neighbourhood Aggregation for Graph Nets](https://papers.nips.cc/paper_files/paper/2020/hash/99cad265a1768cc2dd013f0e740300ae-Abstract.html)
 - [ ] Rong, Huang, Xu, Huang (2020), [DropEdge: Towards Deep Graph Convolutional Networks on Node Classification](https://arxiv.org/abs/1907.10903)
-- [ ] Ying, Cai, Luo, Zheng, Ke, He, Shen, Liu (2021), [Do Transformers Really Perform Badly for Graph Representation?](https://papers.nips.cc/paper_files/paper/2021/hash/f1c1592588411002af340cbaedd6fc33-Abstract.html)
+- [ ] Ying, Cai, Luo, Zheng, Ke, He, Shen, Liu (2021), [Do Transformers Really Perform Bad for Graph Representation?](https://papers.nips.cc/paper_files/paper/2021/hash/f1c1592588411002af340cbaedd6fc33-Abstract.html)
 - [ ] Brody, Alon, Yahav (2022), [How Attentive are Graph Attention Networks?](https://arxiv.org/abs/2105.14491)
 
 ### 3. Expressive power
