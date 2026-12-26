@@ -442,7 +442,7 @@ url = "https://arxiv.org/abs/1609.02907"
 kind = "method"
 root = "Gcn"
 status = "formalized"
-commit = "1c5f0fc9c83baea78fb1eb5eb36288a9834efba7"
+commit = "2cb6603423be05d5cca7c3aed37d708fb1564fa3"
 starred = true
 note = "In the 5th International Conference on Learning Representations (ICLR 2017)."
 
@@ -694,7 +694,7 @@ url = "https://arxiv.org/abs/1810.00826"
 kind = "theory"
 root = "Gin"
 status = "formalized"
-commit = "981104045c4208ebf7960c60d774720be064055e"
+commit = "9c1538adffcd1d8a7501f43dae2fc2c363a53fcc"
 builds_on = ["gcn"]
 starred = true
 note = "In the 7th International Conference on Learning Representations (ICLR 2019)."
