@@ -367,8 +367,11 @@ title = "Convolutional Neural Networks on Graphs with Fast Localized Spectral Fi
 url = "https://papers.nips.cc/paper_files/paper/2016/hash/04df4d434d481c5bb723be1b6df1ee65-Abstract.html"
 kind = "method"
 root = "ChebNet"
-status = "todo"
+status = "partial"
 note = "In Advances in Neural Information Processing Systems 29 (NeurIPS 2016)."
+covered_by = [
+  { repo = "lean4-gcn", what = "the filters of its Section 2.1 as Kipf and Welling restate them: a Chebyshev polynomial of the Laplacian of order K is K-localized (Gcn.equation5_localized), and it is evaluated in a number of operations linear in K and in the numbers of edges and nodes (Gcn.equation5_cost)" },
+]
 
 [[paper]]
 id = "vgae"
@@ -438,7 +441,8 @@ title = "Semi-Supervised Classification with Graph Convolutional Networks"
 url = "https://arxiv.org/abs/1609.02907"
 kind = "method"
 root = "Gcn"
-status = "todo"
+status = "formalized"
+commit = "ad5c09b94a72386bf19c1adae351b29ca99165b9"
 starred = true
 note = "In the 5th International Conference on Learning Representations (ICLR 2017)."
 

@@ -30,12 +30,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Node embeddings](#1-node-embeddings) | 20 | 0 | 0 | 0 | 20 |
-| [2. Graph neural network models](#2-graph-neural-network-models) | 20 | 0 | 0 | 0 | 20 |
+| [2. Graph neural network models](#2-graph-neural-network-models) | 20 | 1 | 0 | 1 | 18 |
 | [3. Expressive power](#3-expressive-power) | 13 | 0 | 0 | 0 | 13 |
 | [4. Oversmoothing and over-squashing](#4-oversmoothing-and-over-squashing) | 18 | 0 | 0 | 0 | 18 |
 | [5. Generalization and transferability](#5-generalization-and-transferability) | 9 | 0 | 0 | 0 | 9 |
 | [6. Semi-supervised learning](#6-semi-supervised-learning) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **85** | **0** | **0** | **0** | **85** |
+| **All** | **85** | **1** | **0** | **1** | **83** |
 
 <!-- END catalog:summary -->
 
@@ -80,12 +80,12 @@ The starred papers (★) are a shorter route through the field.
 
 - [ ] Scarselli, Gori, Tsoi, Hagenbuchner, Monfardini (2009), [The Graph Neural Network Model](https://doi.org/10.1109/tnn.2008.2005605)
 - [ ] Bruna, Zaremba, Szlam, LeCun (2014), [Spectral Networks and Locally Connected Networks on Graphs](https://arxiv.org/abs/1312.6203)
-- [ ] Defferrard, Bresson, Vandergheynst (2016), [Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering](https://papers.nips.cc/paper_files/paper/2016/hash/04df4d434d481c5bb723be1b6df1ee65-Abstract.html)
+- [ ] Defferrard, Bresson, Vandergheynst (2016), [Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering](https://papers.nips.cc/paper_files/paper/2016/hash/04df4d434d481c5bb723be1b6df1ee65-Abstract.html), partly covered by lean4-gcn
 - [ ] Kipf, Welling (2016), [Variational Graph Auto-Encoders](https://arxiv.org/abs/1611.07308)
 - [ ] Li, Tarlow, Brockschmidt, Zemel (2016), [Gated Graph Sequence Neural Networks](https://arxiv.org/abs/1511.05493)
 - [ ] ★ Gilmer, Schoenholz, Riley, Vinyals, Dahl (2017), [Neural Message Passing for Quantum Chemistry](https://proceedings.mlr.press/v70/gilmer17a.html)
 - [ ] Hamilton, Ying, Leskovec (2017), [Inductive Representation Learning on Large Graphs](https://papers.nips.cc/paper_files/paper/2017/hash/5dd9db5e033da9c6fb5ba83c7a7ebea9-Abstract.html)
-- [ ] ★ Kipf, Welling (2017), [Semi-Supervised Classification with Graph Convolutional Networks](https://arxiv.org/abs/1609.02907)
+- [x] ★ Kipf, Welling (2017), [Semi-Supervised Classification with Graph Convolutional Networks](https://arxiv.org/abs/1609.02907): [lean4-gcn](https://github.com/formal-network-science/lean4-gcn)
 - [ ] Veličković, Cucurull, Casanova, Romero, Liò, Bengio (2018), [Graph Attention Networks](https://arxiv.org/abs/1710.10903)
 - [ ] Xu, Li, Tian, Sonobe, Kawarabayashi, Jegelka (2018), [Representation Learning on Graphs with Jumping Knowledge Networks](https://proceedings.mlr.press/v80/xu18c.html)
 - [ ] Ying, You, Morris, Ren, Hamilton, Leskovec (2018), [Hierarchical Graph Representation Learning with Differentiable Pooling](https://papers.nips.cc/paper_files/paper/2018/hash/e77dbaf6759253c7c6d0efc5690369c7-Abstract.html)
