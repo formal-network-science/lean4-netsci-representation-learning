@@ -442,7 +442,7 @@ url = "https://arxiv.org/abs/1609.02907"
 kind = "method"
 root = "Gcn"
 status = "formalized"
-commit = "ad5c09b94a72386bf19c1adae351b29ca99165b9"
+commit = "1c5f0fc9c83baea78fb1eb5eb36288a9834efba7"
 starred = true
 note = "In the 5th International Conference on Learning Representations (ICLR 2017)."
 
