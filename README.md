@@ -31,11 +31,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Node embeddings](#1-node-embeddings) | 20 | 0 | 0 | 0 | 20 |
 | [2. Graph neural network models](#2-graph-neural-network-models) | 20 | 1 | 0 | 1 | 18 |
-| [3. Expressive power](#3-expressive-power) | 13 | 0 | 0 | 0 | 13 |
+| [3. Expressive power](#3-expressive-power) | 13 | 1 | 0 | 0 | 12 |
 | [4. Oversmoothing and over-squashing](#4-oversmoothing-and-over-squashing) | 18 | 0 | 0 | 0 | 18 |
 | [5. Generalization and transferability](#5-generalization-and-transferability) | 9 | 0 | 0 | 0 | 9 |
 | [6. Semi-supervised learning](#6-semi-supervised-learning) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **85** | **1** | **0** | **1** | **83** |
+| **All** | **85** | **2** | **0** | **1** | **82** |
 
 <!-- END catalog:summary -->
 
@@ -106,7 +106,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Maron, Ben-Hamu, Shamir, Lipman (2019), [Invariant and Equivariant Graph Networks](https://arxiv.org/abs/1812.09902)
 - [ ] Maron, Fetaya, Segol, Lipman (2019), [On the Universality of Invariant Networks](https://proceedings.mlr.press/v97/maron19a.html)
 - [ ] Morris, Ritzert, Fey, Hamilton, Lenssen, Rattan, Grohe (2019), [Weisfeiler and Leman Go Neural: Higher-Order Graph Neural Networks](https://doi.org/10.1609/aaai.v33i01.33014602)
-- [ ] ★ Xu, Hu, Leskovec, Jegelka (2019), [How Powerful are Graph Neural Networks?](https://arxiv.org/abs/1810.00826)
+- [x] ★ Xu, Hu, Leskovec, Jegelka (2019), [How Powerful are Graph Neural Networks?](https://arxiv.org/abs/1810.00826): [lean4-gin](https://github.com/formal-network-science/lean4-gin)
 - [ ] Barceló, Kostylev, Monet, Pérez, Reutter, Silva (2020), [The logical expressiveness of graph neural networks](https://hal.science/hal-03356968)
 - [ ] Chen, Chen, Villar, Bruna (2020), [Can Graph Neural Networks Count Substructures?](https://papers.nips.cc/paper_files/paper/2020/hash/75877cb75154206c4e65e76b88a12712-Abstract.html)
 - [ ] Loukas (2020), [What graph neural networks cannot learn: depth vs width](https://arxiv.org/abs/1907.03199)

@@ -693,7 +693,9 @@ title = "How Powerful are Graph Neural Networks?"
 url = "https://arxiv.org/abs/1810.00826"
 kind = "theory"
 root = "Gin"
-status = "todo"
+status = "formalized"
+commit = "981104045c4208ebf7960c60d774720be064055e"
+builds_on = ["gcn"]
 starred = true
 note = "In the 7th International Conference on Learning Representations (ICLR 2019)."
 
